@@ -1,0 +1,12 @@
+The principal goal of this project is to create an app that can help teacher to form working or learning group.
+Constar:
+	In the majority of school when the teacher want to form group, they do it randomly. That's not so good cuz it impacts the performance of the group formed. It's one of the important reason of the failure of some working group. Another teacher prefers choosing some best students to be in  each group thinking it's the best way. But in the majority of theses cases the totally work is done by theses lasts .
+ 
+Approach solution: 
+	This app will be based on data analyse / data science to make show all the groups formed is balanced in other words there are complementarity between the student and all of the group have the same chance to have a good mark. So any group haven't most chance to have a great mark than another.
+
+Needs:
+	A dataframe based on real experience grouping : The performances of students in all discipline or the principally (Math, Linguistics , Physics , Physical …) so the users must identify the rate of each ability for each student to insert them. This df will must contain also the previous school, the sex, the timespleet … for a deep analyse 
+	The app will be set on sklearn using Kmeans cuz it's for classification ( I think I don(t know if I will find another best tools)
+ 
+'''' For this instances let's start doing somethong with the data frame that I downloaded on https://archive.ics.uci.edu/dataset/320/student+performance '''''
